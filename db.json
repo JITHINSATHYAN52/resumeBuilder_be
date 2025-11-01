@@ -1,0 +1,29 @@
+{
+  "resumeDatas": [
+    {
+      "id": "ab35",
+      "fullName": "Athira AB",
+      "jobTitle": "Pharmacist",
+      "Location": "Trivandrum",
+      "Email": "athiraanil784@gmail.com",
+      "PhoneNumber": "7898777766",
+      "GitHub": "Github",
+      "LinkedIn": "linked in",
+      "Portfolio": "portfolio",
+      "CourseName": "d pharm",
+      "CollegeName": "Aj college",
+      "University": "Kerala University",
+      "Job": "job",
+      "CompanyName": "Gokulam medical college",
+      "LocationofWork": "Attingal",
+      "Duration": "6 months",
+      "Summary": "I'am a registered pharmacist with experience ",
+      "skills": [
+        "c-pac",
+        "Bill handling",
+        "Customer dealing"
+      ],
+      "Passout": "2020"
+    }
+  ]
+}
